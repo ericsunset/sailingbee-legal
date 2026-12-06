@@ -25,7 +25,7 @@
 <div class="wrap">
   <div class="brand">SailingBee</div>
   <h1>Privacy Policy</h1>
-  <p class="meta">Effective date: November 27, 2026 &nbsp;·&nbsp; Last updated: December 5, 2026</p>
+  <p class="meta">Effective date: November 27, 2026 &nbsp;·&nbsp; Last updated: December 6, 2026</p>
 
   <p>We built SailingBee for sailors, not for data collection. Here's exactly what we collect, why, who receives it, and how you can control it.</p>
 
@@ -40,6 +40,7 @@
     <tr><td>Posts, joins, and chat messages</td><td>Core app functionality. Posts are public: anyone who uses the app or opens a sail's share link can see them.</td></tr>
     <tr><td>Blocked users</td><td>To hide the people you block and stop them from joining your sails</td></tr>
     <tr><td>Support and report messages</td><td>To answer you and to investigate safety or abuse reports</td></tr>
+    <tr><td>Support screenshot</td><td>Optional — one image that you attach to a support message, so that we can see the problem</td></tr>
     <tr><td>Reports of posts, chat messages, and join requests, with a copy of the reported content and its author's name</td><td>To investigate safety or abuse reports</td></tr>
     <tr><td>Device push token</td><td>Sending you notifications you've opted into</td></tr>
     <tr><td>Device location (optional)</td><td>Showing sails near you. See section 2.</td></tr>
@@ -67,7 +68,7 @@
   <table>
     <tr><th>Provider</th><th>What it does</th><th>What it receives</th></tr>
     <tr><td><strong>Supabase</strong></td><td>Database, sign-in, and chat</td><td>Your account and profile data, posts, joins, chat messages, blocks, support messages, and device push token. Your email address, and your IP address when you sign in or use chat.</td></tr>
-    <tr><td><strong>Cloudflare</strong></td><td>Runs our server (Workers), stores profile photos (R2), and sends email (Email Service)</td><td>Every request the app makes to our server, including your IP address and, for nearby browsing, your coordinates. Your profile photo. Your email address and sign-in code when we email you a code. The text of your support messages and reports, including the reported content and its author's name, which we email to our support inbox.</td></tr>
+    <tr><td><strong>Cloudflare</strong></td><td>Runs our server (Workers), stores profile photos (R2), and sends email (Email Service)</td><td>Every request the app makes to our server, including your IP address and, for nearby browsing, your coordinates. Your profile photo. Your email address and sign-in code when we email you a code. The text of your support messages and reports, including the reported content and its author's name, which we email to our support inbox. A screenshot that you attach to a support message, which we store in a private R2 bucket and email to our support inbox.</td></tr>
     <tr><td><strong>Google Places</strong></td><td>Venue search when you choose a place for a sail</td><td>The text you type in the venue search and the place you pick. Our server sends these, so Google does not receive your account details or your IP address.</td></tr>
     <tr><td><strong>Apple Push Notification service</strong></td><td>Delivers notifications</td><td>Your device push token and the notification text, such as a sail title, a sailor's name, or a chat message preview.</td></tr>
     <tr><td><strong>Sentry</strong></td><td>Crash reporting, error monitoring, and performance monitoring</td><td>Crash and error reports, performance traces, device and app details, your user ID, email address, and IP address, and the addresses of recent requests from the app, which can include your coordinates for nearby browsing.</td></tr>
@@ -83,7 +84,7 @@
     <li>The blocks you made, and the blocks other users made against you</li>
     <li>Your joins on upcoming sails. If you were on the crew, we tell the host that you left.</li>
   </ul>
-  <p><strong>Deleted within minutes:</strong> your profile photo and your sign-in account. We normally delete them right away. If a step fails, a scheduled job tries again every 15 minutes until it is done.</p>
+  <p><strong>Deleted within minutes:</strong> your profile photo, the screenshots that you attached to support messages, and your sign-in account. We normally delete them right away. If a step fails, a scheduled job tries again every 15 minutes until it is done.</p>
   <p><strong>Kept without your identity:</strong></p>
   <ul>
     <li>We cancel your upcoming sails as host and tell their crew. The cancelled sails stay, as your other posts do.</li>
